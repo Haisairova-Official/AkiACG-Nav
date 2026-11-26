@@ -29,9 +29,9 @@ AkiACG导航：全屏随机二次元 / 本机自定义模糊壁纸（IndexedDB �
 
 ## 域名与部署
 
-- 本项目部署到 **`www.akiacg.com`**。
+- 本项目通过 **Cloudflare Pages** 部署到 **`www.akiacg.com`**（纯静态，无需构建命令，输出目录 `/`）。
 - 根域名 **`akiacg.com`** 继续部署现有主页，两者保持独立。
-- 首次上线后请分别访问 `https://akiacg.com/` 和 `https://www.akiacg.com/`，确认各自显示对应内容，且托管平台未自动将其中一个重定向到另一个。
+- 首次上线后请分别访问 `https://akiacg.com/` 和 `https://www.akiacg.com/`，确认各自显示对应内容，且未发生相互重定向。
 
 ## 本地预览
 
