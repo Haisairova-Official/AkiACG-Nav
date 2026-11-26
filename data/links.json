@@ -1,0 +1,1385 @@
+{
+  "meta": {
+    "forumUrl": "https://forum.akiacg.com/",
+    "githubUrl": "https://github.com/Haisairova-Official/AkiACG-Nav/blob/main/data/links.json",
+    "mainSiteUrl": "https://akiacg.com/"
+  },
+  "engines": [
+    {
+      "id": "bing",
+      "name": "Bing",
+      "url": "https://www.bing.com/search?q={q}"
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "url": "https://www.google.com/search?q={q}"
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "url": "https://www.baidu.com/s?wd={q}"
+    },
+    {
+      "id": "bilibili",
+      "name": "B站",
+      "url": "https://search.bilibili.com/all?keyword={q}"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "url": "https://github.com/search?q={q}"
+    },
+    {
+      "id": "moegirl",
+      "name": "萌娘百科",
+      "url": "https://zh.moegirl.org.cn/index.php?search={q}"
+    }
+  ],
+  "categories": [
+    {
+      "id": "rhythm",
+      "name": "音游",
+      "label": "音游查分、机厅与资料",
+      "items": [
+        {
+          "id": "diving-fish",
+          "name": "水鱼查分器",
+          "url": "https://www.diving-fish.com/maimaidx/prober/",
+          "desc": "查舞萌 DX 和中二节奏成绩，也能看舞萌 B50。",
+          "tags": [
+            "舞萌",
+            "maimai",
+            "中二",
+            "查分",
+            "b50",
+            "chunithm"
+          ],
+          "shortName": "水鱼查分器",
+          "icon": "assets/icons/diving-fish.png",
+          "code": "1"
+        },
+        {
+          "id": "lxns-maimai",
+          "name": "落雪咖啡屋",
+          "url": "https://maimai.lxns.net/",
+          "desc": "查舞萌和中二的国服成绩。接查分机器人的可以看 API。",
+          "tags": [
+            "舞萌",
+            "maimai",
+            "落雪",
+            "查分",
+            "api"
+          ],
+          "shortName": "落雪咖啡屋",
+          "icon": "assets/icons/lxns-maimai.png",
+          "code": "2"
+        },
+        {
+          "id": "bemanicn-map",
+          "name": "BEMANICN 街机地图",
+          "url": "https://map.bemanicn.com/",
+          "desc": "按城市和机种找机厅。",
+          "tags": [
+            "机厅",
+            "机台",
+            "出勤",
+            "附近",
+            "地图",
+            "bemanicn",
+            "舞萌",
+            "中二"
+          ],
+          "shortName": "街机地图",
+          "icon": "assets/icons/bemanicn-map.png",
+          "code": "3"
+        },
+        {
+          "id": "maimai-jp",
+          "name": "maimai DX 官网（日本版）",
+          "url": "https://maimai.sega.jp/",
+          "desc": "日本版 maimai 的新曲和活动公告。",
+          "tags": [
+            "舞萌",
+            "sega",
+            "日服",
+            "官站",
+            "曲目"
+          ],
+          "shortName": "maimai DX",
+          "icon": "assets/icons/maimai-jp.png",
+          "code": "4"
+        },
+        {
+          "id": "silentblue",
+          "name": "SilentBlue",
+          "url": "https://silentblue.remywiki.com/",
+          "desc": "查 SEGA 街机音游的曲目来历和收录版本。",
+          "tags": [
+            "曲库",
+            "sega",
+            "定数",
+            "wiki",
+            "街机"
+          ],
+          "shortName": "SilentBlue",
+          "icon": "assets/icons/silentblue.png",
+          "code": "5"
+        },
+        {
+          "id": "arcaea-wiki",
+          "name": "Arcaea 中文维基",
+          "url": "https://wiki.arcaea.cn/",
+          "desc": "查谱面定数、搭档能力和歌曲解禁条件。",
+          "tags": [
+            "arcaea",
+            "韵律源点",
+            "wiki",
+            "定数"
+          ],
+          "shortName": "Arcaea 维基",
+          "icon": "assets/icons/arcaea-wiki.png",
+          "code": "6"
+        },
+        {
+          "id": "osu",
+          "name": "osu!",
+          "url": "https://osu.ppy.sh/",
+          "desc": "下载谱面、看排名，也能去论坛聊打图。",
+          "tags": [
+            "osu",
+            "谱面",
+            "pc音游"
+          ],
+          "shortName": "osu!",
+          "icon": "assets/icons/osu.png",
+          "code": "7"
+        }
+      ]
+    },
+    {
+      "id": "acg",
+      "name": "动画漫画",
+      "label": "番表、评分、百科与画站",
+      "items": [
+        {
+          "id": "bangumi",
+          "name": "Bangumi 番组计划",
+          "url": "https://bgm.tv/",
+          "desc": "记追过的番、读过的漫画和玩过的游戏，也能看短评。",
+          "tags": [
+            "番剧",
+            "评分",
+            "记录",
+            "bgm",
+            "动漫"
+          ],
+          "shortName": "Bangumi",
+          "icon": "assets/icons/bangumi.png",
+          "code": "8"
+        },
+        {
+          "id": "yuc-wiki",
+          "name": "長門番堂",
+          "url": "https://yuc.wiki/",
+          "desc": "按季度翻新番表，也能查以前哪一季播过什么。",
+          "tags": [
+            "新番",
+            "番表",
+            "季度",
+            "动画",
+            "yuc"
+          ],
+          "shortName": "長門番堂",
+          "icon": "assets/icons/yuc-wiki.png",
+          "code": "9"
+        },
+        {
+          "id": "moegirl",
+          "name": "萌娘百科",
+          "url": "https://zh.moegirl.org.cn/",
+          "desc": "查角色、声优，或者看看一个梗是哪来的。",
+          "tags": [
+            "百科",
+            "wiki",
+            "动漫",
+            "词条"
+          ],
+          "shortName": "萌娘百科",
+          "icon": "assets/icons/moegirl.png",
+          "code": "a"
+        },
+        {
+          "id": "pixiv",
+          "name": "pixiv",
+          "url": "https://www.pixiv.net/",
+          "desc": "看画师的插画、漫画，也有人在这里发小说。",
+          "tags": [
+            "插画",
+            "同人",
+            "p站",
+            "壁纸"
+          ],
+          "shortName": "pixiv",
+          "icon": "assets/icons/pixiv.png",
+          "code": "b"
+        },
+        {
+          "id": "ann",
+          "name": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/",
+          "desc": "看英文动画新闻，查一部作品的制作人员。",
+          "tags": [
+            "资讯",
+            "动画",
+            "staff",
+            "新闻"
+          ],
+          "shortName": "ANN",
+          "icon": "assets/icons/ann.png",
+          "code": "e"
+        },
+        {
+          "id": "anime-taizen",
+          "code": "16",
+          "name": "日本动画大全",
+          "shortName": "动画大全",
+          "url": "https://db.animedb.jp/",
+          "desc": "记得日文片名却想不起哪年播的，可以按名字或年代翻日本动画条目。",
+          "tags": [
+            "动画",
+            "老番",
+            "日文片名",
+            "放送年份",
+            "アニメ大全"
+          ],
+          "icon": "assets/icons/anime-taizen.png"
+        },
+        {
+          "id": "media-arts-db",
+          "code": "17",
+          "name": "日本媒体艺术数据库",
+          "shortName": "艺文档案",
+          "url": "https://mediaarts-db.artmuseums.go.jp/",
+          "desc": "查日本漫画的出版记录，也能找动画、游戏和媒体艺术作品的档案。",
+          "tags": [
+            "漫画",
+            "出版",
+            "动画",
+            "游戏史",
+            "日本"
+          ],
+          "icon": "assets/icons/media-arts-db.png"
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "name": "电脑主机",
+      "label": "PC 游戏、视觉小说与主机支援",
+      "items": [
+        {
+          "id": "steam",
+          "name": "Steam 商店",
+          "url": "https://store.steampowered.com/",
+          "desc": "找 PC 游戏，买之前翻翻玩家评测。",
+          "tags": [
+            "游戏",
+            "pc",
+            "单机"
+          ],
+          "shortName": "Steam",
+          "icon": "assets/icons/steam.png",
+          "code": "c"
+        },
+        {
+          "id": "vndb",
+          "name": "VNDB",
+          "url": "https://vndb.org/",
+          "desc": "查 Galgame 的发行版本、制作组和人物资料。",
+          "tags": [
+            "galgame",
+            "视觉小说",
+            "数据库"
+          ],
+          "shortName": "VNDB",
+          "icon": "assets/icons/vndb.png",
+          "code": "d"
+        },
+        {
+          "id": "playstation-support",
+          "code": "18",
+          "name": "PlayStation 支持服务",
+          "shortName": "PS 支援",
+          "url": "https://www.playstation.com/zh-hans-cn/support/",
+          "desc": "PS5 连不上网、手柄配不上对，先来查索尼的排查步骤。",
+          "tags": [
+            "PlayStation",
+            "PS5",
+            "PS4",
+            "手柄",
+            "主机维修"
+          ],
+          "icon": "assets/icons/playstation-support.png"
+        },
+        {
+          "id": "nintendo-support-hk",
+          "code": "19",
+          "name": "任天堂香港支援",
+          "shortName": "任天堂支援",
+          "url": "https://support.nintendo.com/hk/index.html",
+          "desc": "查港区账号、存档备份和主机送修说明，页面是繁体中文。",
+          "tags": [
+            "任天堂",
+            "Switch",
+            "港服",
+            "存档",
+            "维修"
+          ],
+          "icon": "assets/icons/nintendo-support-hk.png"
+        },
+        {
+          "id": "supertuxkart",
+          "code": "1a",
+          "name": "SuperTuxKart",
+          "shortName": "SuperTux",
+          "url": "https://supertuxkart.net/",
+          "desc": "下载开源卡丁车游戏，和朋友挑张赛道跑几圈。",
+          "tags": [
+            "赛车",
+            "卡丁车",
+            "多人",
+            "开源游戏"
+          ],
+          "icon": "assets/icons/supertuxkart.png"
+        },
+        {
+          "id": "openttd",
+          "code": "1b",
+          "name": "OpenTTD",
+          "shortName": "OpenTTD",
+          "url": "https://www.openttd.org/",
+          "desc": "喜欢铺铁路、排时刻表的话，可以从这里下载游戏或查运输教程。",
+          "tags": [
+            "模拟经营",
+            "铁路",
+            "交通",
+            "开源游戏"
+          ],
+          "icon": "assets/icons/openttd.png"
+        },
+        {
+          "id": "xonotic",
+          "code": "1c",
+          "name": "Xonotic",
+          "shortName": "Xonotic",
+          "url": "https://xonotic.org/",
+          "desc": "下载这款开源竞技射击游戏，先看新手指南，再找服务器开一局。",
+          "tags": [
+            "FPS",
+            "竞技场",
+            "联机",
+            "开源游戏"
+          ],
+          "icon": "assets/icons/xonotic.svg"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "影音社区",
+      "label": "视频、音乐、直播与社区",
+      "items": [
+        {
+          "id": "bilibili",
+          "name": "哔哩哔哩",
+          "url": "https://www.bilibili.com/",
+          "desc": "看音游手元、找教程，也能蹲直播。",
+          "tags": [
+            "b站",
+            "视频",
+            "手元",
+            "直播",
+            "弹幕"
+          ],
+          "shortName": "哔哩哔哩",
+          "icon": "assets/icons/bilibili.png",
+          "code": "f"
+        },
+        {
+          "id": "youtube",
+          "name": "YouTube",
+          "url": "https://www.youtube.com/",
+          "desc": "找街机谱面录屏，或者看技术频道。",
+          "tags": [
+            "视频",
+            "ytb",
+            "谱面",
+            "直播"
+          ],
+          "shortName": "YouTube",
+          "icon": "assets/icons/youtube.png",
+          "code": "g"
+        },
+        {
+          "id": "netease-music",
+          "name": "网易云音乐",
+          "url": "https://music.163.com/",
+          "desc": "听歌、翻歌单，也能找找音游原声。",
+          "tags": [
+            "音乐",
+            "ost",
+            "听歌"
+          ],
+          "shortName": "网易云音乐",
+          "icon": "assets/icons/netease-music.png",
+          "code": "h"
+        },
+        {
+          "id": "twitch",
+          "name": "Twitch",
+          "url": "https://www.twitch.tv/",
+          "desc": "看游戏和音乐直播。",
+          "tags": [
+            "直播",
+            "游戏",
+            "音游"
+          ],
+          "shortName": "Twitch",
+          "icon": "assets/icons/twitch.png",
+          "code": "i"
+        },
+        {
+          "id": "x-com",
+          "name": "X",
+          "url": "https://x.com/",
+          "desc": "看画师近况和音游官推的公告。",
+          "tags": [
+            "twitter",
+            "推特",
+            "资讯",
+            "画师"
+          ],
+          "shortName": "X",
+          "icon": "assets/icons/x-com.png",
+          "code": "j"
+        },
+        {
+          "id": "v2ex",
+          "name": "V2EX",
+          "url": "https://www.v2ex.com/",
+          "desc": "聊开发、硬件，还有折腾设备时碰到的问题。",
+          "tags": [
+            "社区",
+            "开发",
+            "数码",
+            "论坛"
+          ],
+          "shortName": "V2EX",
+          "icon": "assets/icons/v2ex.png",
+          "code": "k"
+        },
+        {
+          "id": "musicbrainz",
+          "code": "1d",
+          "name": "MusicBrainz 音乐资料库",
+          "shortName": "MusicBrainz",
+          "url": "https://musicbrainz.org/search",
+          "desc": "同一张原声带出了好几个版本时，按曲目、发行日期和唱片编号对一对。",
+          "tags": [
+            "音乐",
+            "唱片",
+            "OST",
+            "原声带",
+            "曲目"
+          ],
+          "icon": "assets/icons/musicbrainz.png"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI 工具",
+      "label": "聊天入口与本地模型音频工具",
+      "items": [
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "url": "https://chatgpt.com/",
+          "desc": "OpenAI 的聊天入口，也能在这里问代码。",
+          "tags": [
+            "ai",
+            "openai",
+            "gpt",
+            "对话"
+          ],
+          "shortName": "ChatGPT",
+          "icon": "assets/icons/chatgpt.png",
+          "code": "l"
+        },
+        {
+          "id": "gemini",
+          "name": "Gemini",
+          "url": "https://gemini.google.com/",
+          "desc": "Google 的聊天入口，可以带图提问。",
+          "tags": [
+            "ai",
+            "google",
+            "gemini",
+            "对话"
+          ],
+          "shortName": "Gemini",
+          "icon": "assets/icons/gemini.png",
+          "code": "m"
+        },
+        {
+          "id": "claude",
+          "name": "Claude",
+          "url": "https://claude.ai/",
+          "desc": "在 Claude 里读长文、讨论代码。",
+          "tags": [
+            "ai",
+            "anthropic",
+            "claude",
+            "编程"
+          ],
+          "shortName": "Claude",
+          "icon": "assets/icons/claude.png",
+          "code": "n"
+        },
+        {
+          "id": "deepseek",
+          "name": "DeepSeek",
+          "url": "https://chat.deepseek.com/",
+          "desc": "DeepSeek 网页版，打开就到对话页。",
+          "tags": [
+            "ai",
+            "deepseek",
+            "对话"
+          ],
+          "shortName": "DeepSeek",
+          "icon": "assets/icons/deepseek.png",
+          "code": "o"
+        },
+        {
+          "id": "ollama-local",
+          "code": "1e",
+          "name": "Ollama 本地模型",
+          "shortName": "Ollama",
+          "url": "https://ollama.com/",
+          "desc": "在自己电脑上装 Ollama，挑一个开源模型跑起来聊天。",
+          "tags": [
+            "AI",
+            "Ollama",
+            "本地模型",
+            "离线",
+            "大语言模型"
+          ],
+          "icon": "assets/icons/ollama-local.png"
+        },
+        {
+          "id": "whisper-cpp",
+          "code": "1f",
+          "name": "whisper.cpp",
+          "shortName": "whisper.cpp",
+          "url": "https://github.com/ggml-org/whisper.cpp",
+          "desc": "在本机把访谈或会议录音转成文字，不用把音频交给在线服务。",
+          "tags": [
+            "AI",
+            "Whisper",
+            "语音识别",
+            "转录",
+            "字幕"
+          ],
+          "icon": "assets/icons/whisper-cpp.png"
+        },
+        {
+          "id": "ultimate-vocal-remover",
+          "code": "1g",
+          "name": "Ultimate Vocal Remover",
+          "shortName": "UVR",
+          "url": "https://ultimatevocalremover.com/",
+          "desc": "想听清自己录的翻唱，就把人声和伴奏拆成两条音轨。",
+          "tags": [
+            "AI",
+            "UVR",
+            "人声分离",
+            "伴奏",
+            "翻唱"
+          ],
+          "icon": "assets/icons/ultimate-vocal-remover.png"
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "name": "开发文档",
+      "label": "源码托管、语法文档与调试",
+      "items": [
+        {
+          "id": "github",
+          "name": "GitHub",
+          "url": "https://github.com/",
+          "desc": "找项目源码、翻 issue，也能用 Pages 挂个静态站。",
+          "tags": [
+            "代码",
+            "开源",
+            "git",
+            "仓库"
+          ],
+          "shortName": "GitHub",
+          "icon": "assets/icons/github.png",
+          "code": "s"
+        },
+        {
+          "id": "mdn",
+          "name": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/zh-CN/",
+          "desc": "查 HTML 标签、CSS 属性和 JavaScript 用法。",
+          "tags": [
+            "前端",
+            "web",
+            "css",
+            "js",
+            "文档"
+          ],
+          "shortName": "MDN",
+          "icon": "assets/icons/mdn.png",
+          "code": "v"
+        },
+        {
+          "id": "regex101",
+          "name": "regex101",
+          "url": "https://regex101.com/",
+          "desc": "贴一段文本试正则，看每一段匹配了什么。",
+          "tags": [
+            "正则",
+            "regex",
+            "调试"
+          ],
+          "shortName": "regex101",
+          "icon": "assets/icons/regex101.png",
+          "code": "z"
+        },
+        {
+          "id": "caniuse",
+          "name": "Can I use",
+          "url": "https://caniuse.com/",
+          "desc": "查某个 CSS 属性或 Web API 从哪版浏览器开始支持。",
+          "tags": [
+            "浏览器",
+            "兼容",
+            "css",
+            "前端"
+          ],
+          "shortName": "Can I use",
+          "icon": "assets/icons/caniuse.png",
+          "code": "10"
+        },
+        {
+          "id": "python-docs",
+          "code": "1h",
+          "name": "Python 3 中文文档",
+          "shortName": "Python 文档",
+          "url": "https://docs.python.org/zh-cn/3/",
+          "desc": "查 Python 函数怎么写、标准库有哪些参数，刚入门也可以从教程读起。",
+          "tags": [
+            "Python",
+            "中文文档",
+            "标准库",
+            "编程"
+          ],
+          "icon": "assets/icons/python-docs.png"
+        },
+        {
+          "id": "rust-book",
+          "code": "1i",
+          "name": "The Rust Programming Language",
+          "shortName": "Rust 教材",
+          "url": "https://doc.rust-lang.org/book/",
+          "desc": "跟着官方教材写 Rust，卡在所有权或借用时可以回头看对应章节。",
+          "tags": [
+            "Rust",
+            "所有权",
+            "借用",
+            "编程教材",
+            "英文"
+          ],
+          "icon": "assets/icons/rust-book.svg"
+        },
+        {
+          "id": "pro-git-zh",
+          "code": "1j",
+          "name": "Pro Git 中文版",
+          "shortName": "Pro Git",
+          "url": "https://git-scm.com/book/zh/v2",
+          "desc": "分支合并、远程仓库或撤销提交拿不准时，按章节查例子。",
+          "tags": [
+            "Git",
+            "版本控制",
+            "分支",
+            "中文文档"
+          ],
+          "icon": "assets/icons/pro-git-zh.png"
+        }
+      ]
+    },
+    {
+      "id": "sysnet",
+      "name": "系统网络",
+      "label": "Linux 镜像、手册与网络查询",
+      "items": [
+        {
+          "id": "tuna-mirrors",
+          "name": "清华大学开源软件镜像站",
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/",
+          "desc": "下载 Linux 安装镜像，查软件源怎么配。",
+          "tags": [
+            "镜像",
+            "linux",
+            "iso",
+            "软件源",
+            "tuna",
+            "清华源"
+          ],
+          "shortName": "清华镜像站",
+          "icon": "assets/icons/tuna-mirrors.png",
+          "code": "t"
+        },
+        {
+          "id": "archwiki",
+          "name": "ArchWiki",
+          "url": "https://wiki.archlinux.org/",
+          "desc": "装 Arch、配系统、排故时翻这里。",
+          "tags": [
+            "linux",
+            "arch",
+            "文档",
+            "排障"
+          ],
+          "shortName": "ArchWiki",
+          "icon": "assets/icons/archwiki.svg",
+          "code": "u"
+        },
+        {
+          "id": "ipsb",
+          "name": "IP.SB",
+          "url": "https://ip.sb/",
+          "desc": "看当前出口 IP，以及它属于哪个自治系统。",
+          "tags": [
+            "ip",
+            "网络",
+            "asn"
+          ],
+          "shortName": "IP.SB",
+          "icon": "assets/icons/ipsb.png",
+          "code": "x"
+        },
+        {
+          "id": "bgptools",
+          "name": "bgp.tools",
+          "url": "https://bgp.tools/",
+          "desc": "从 AS 号查路由前缀和互联网络。",
+          "tags": [
+            "bgp",
+            "asn",
+            "网络",
+            "路由"
+          ],
+          "shortName": "bgp.tools",
+          "icon": "assets/icons/bgptools.png",
+          "code": "y"
+        },
+        {
+          "id": "debian-doc",
+          "code": "1k",
+          "name": "Debian 官方文档",
+          "shortName": "Debian 文档",
+          "url": "https://www.debian.org/doc/",
+          "desc": "装 Debian 前看安装手册，准备跨版本升级时先读发行说明。",
+          "tags": [
+            "Debian",
+            "Linux",
+            "安装",
+            "系统升级"
+          ],
+          "icon": "assets/icons/debian-doc.svg"
+        },
+        {
+          "id": "tldr-pages",
+          "code": "1l",
+          "name": "tldr pages 命令速查",
+          "shortName": "tldr 速查",
+          "url": "https://tldr.sh/",
+          "desc": "想不起 tar 怎么解包时，查命令名就能看到几条常用写法。",
+          "tags": [
+            "Linux",
+            "终端",
+            "命令行",
+            "速查",
+            "shell"
+          ],
+          "icon": "assets/icons/tldr-pages.png"
+        },
+        {
+          "id": "kernel-docs",
+          "code": "1m",
+          "name": "Linux 内核文档",
+          "shortName": "内核文档",
+          "url": "https://docs.kernel.org/",
+          "desc": "想知道某个内核启动参数管什么，直接查 Linux 自己的文档。",
+          "tags": [
+            "Linux",
+            "内核",
+            "启动参数",
+            "驱动",
+            "kernel"
+          ],
+          "icon": "assets/icons/kernel-docs.png"
+        }
+      ]
+    },
+    {
+      "id": "foss",
+      "name": "开源软件",
+      "label": "录屏、播放、剪辑、绘图与同步",
+      "items": [
+        {
+          "id": "obs-studio",
+          "code": "1n",
+          "name": "OBS Studio",
+          "shortName": "OBS",
+          "url": "https://obsproject.com/",
+          "desc": "录一段打歌手元，或把摄像头和游戏画面放进同一场直播。",
+          "tags": [
+            "OBS",
+            "录屏",
+            "直播",
+            "手元"
+          ],
+          "icon": "assets/icons/obs-studio.png"
+        },
+        {
+          "id": "mpv-player",
+          "code": "1o",
+          "name": "mpv 播放器",
+          "shortName": "mpv",
+          "url": "https://mpv.io/",
+          "desc": "在电脑上播放本地视频和外挂字幕，也能用脚本改快捷键。",
+          "tags": [
+            "mpv",
+            "播放器",
+            "字幕",
+            "本地视频"
+          ],
+          "icon": "assets/icons/mpv-player.png"
+        },
+        {
+          "id": "kdenlive",
+          "code": "1p",
+          "name": "Kdenlive 视频编辑器",
+          "shortName": "Kdenlive",
+          "url": "https://kdenlive.org/",
+          "desc": "把几段录像排到时间线上，剪掉打空的部分，留下想发的那一段。",
+          "tags": [
+            "Kdenlive",
+            "剪辑",
+            "视频",
+            "KDE"
+          ],
+          "icon": "assets/icons/kdenlive.png"
+        },
+        {
+          "id": "krita",
+          "code": "1q",
+          "name": "Krita 数字绘画",
+          "shortName": "Krita",
+          "url": "https://krita.org/zh-cn/",
+          "desc": "接上数位板画立绘、勾线和上色，官网有简体中文版。",
+          "tags": [
+            "Krita",
+            "板绘",
+            "插画",
+            "数位板"
+          ],
+          "icon": "assets/icons/krita.png"
+        },
+        {
+          "id": "seven-zip",
+          "code": "1r",
+          "name": "7-Zip",
+          "shortName": "7-Zip",
+          "url": "https://www.7-zip.org/",
+          "desc": "从原作者的网站下载压缩工具，用来打开 7z、ZIP 或 RAR 文件。",
+          "tags": [
+            "7-Zip",
+            "解压",
+            "压缩包",
+            "Windows"
+          ],
+          "icon": "assets/icons/seven-zip.png"
+        },
+        {
+          "id": "syncthing",
+          "code": "1s",
+          "name": "Syncthing",
+          "shortName": "Syncthing",
+          "url": "https://syncthing.net/",
+          "desc": "让笔记本和台式机上的同一个文件夹自动保持一致。",
+          "tags": [
+            "Syncthing",
+            "同步",
+            "文件夹",
+            "多设备"
+          ],
+          "icon": "assets/icons/syncthing.png"
+        },
+        {
+          "id": "libreoffice",
+          "code": "1t",
+          "name": "LibreOffice",
+          "shortName": "LibreOffice",
+          "url": "https://www.libreoffice.org/",
+          "desc": "给电脑装一套离线办公软件，用来改文档、填表格或做演示。",
+          "tags": [
+            "LibreOffice",
+            "办公",
+            "表格",
+            "演示",
+            "离线"
+          ],
+          "icon": "assets/icons/libreoffice.png"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "name": "设计素材",
+      "label": "白板、压图、图标、字体与配色",
+      "items": [
+        {
+          "id": "excalidraw",
+          "name": "Excalidraw",
+          "url": "https://excalidraw.com/",
+          "desc": "画网络拓扑、流程图，手绘风格。",
+          "tags": [
+            "白板",
+            "画图",
+            "拓扑",
+            "流程图"
+          ],
+          "shortName": "Excalidraw",
+          "icon": "assets/icons/excalidraw.png",
+          "code": "p"
+        },
+        {
+          "id": "squoosh",
+          "name": "Squoosh",
+          "url": "https://squoosh.app/",
+          "desc": "在浏览器里压图、转 WebP 或 AVIF，边调边看效果。",
+          "tags": [
+            "图片",
+            "压缩",
+            "webp",
+            "本地"
+          ],
+          "shortName": "Squoosh",
+          "icon": "assets/icons/squoosh.png",
+          "code": "q"
+        },
+        {
+          "id": "lucide-icons",
+          "code": "1u",
+          "name": "Lucide 图标库",
+          "shortName": "Lucide",
+          "url": "https://lucide.dev/icons/",
+          "desc": "搜一个图标，调好线宽和颜色，再拿 SVG 放进网页。",
+          "tags": [
+            "Lucide",
+            "SVG",
+            "图标",
+            "界面设计"
+          ],
+          "icon": "assets/icons/lucide-icons.png"
+        },
+        {
+          "id": "openmoji",
+          "code": "1v",
+          "name": "OpenMoji 开源表情",
+          "shortName": "OpenMoji",
+          "url": "https://openmoji.org/",
+          "desc": "做活动海报或聊天界面时，从同一套画风里挑表情图。",
+          "tags": [
+            "OpenMoji",
+            "emoji",
+            "表情",
+            "SVG"
+          ],
+          "icon": "assets/icons/openmoji.png"
+        },
+        {
+          "id": "source-han-sans",
+          "code": "1w",
+          "name": "思源黑体",
+          "shortName": "思源黑体",
+          "url": "https://github.com/adobe-fonts/source-han-sans",
+          "desc": "做中日文混排的海报时，在官方仓库按语言和字重挑字体。",
+          "tags": [
+            "思源黑体",
+            "字体",
+            "中文",
+            "日文",
+            "排版"
+          ],
+          "icon": "assets/icons/source-han-sans.png"
+        },
+        {
+          "id": "open-color",
+          "code": "1x",
+          "name": "Open Color 界面色板",
+          "shortName": "Open Color",
+          "url": "https://yeun.github.io/open-color/",
+          "desc": "给按钮配色时，在同一排里挑深浅两档，直接抄颜色值。",
+          "tags": [
+            "Open Color",
+            "配色",
+            "色板",
+            "CSS"
+          ],
+          "icon": "assets/icons/open-color.png"
+        },
+        {
+          "id": "poly-haven-textures",
+          "code": "1y",
+          "name": "Poly Haven 纹理库",
+          "shortName": "Poly Haven",
+          "url": "https://polyhaven.com/textures",
+          "desc": "给 3D 场景铺地板或砌砖墙时，按材质找对应的纹理贴图。",
+          "tags": [
+            "Poly Haven",
+            "纹理",
+            "贴图",
+            "3D",
+            "Blender"
+          ],
+          "icon": "assets/icons/poly-haven-textures.png"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "效率工具",
+      "label": "局域网传件、编解码、绘图与办公",
+      "items": [
+        {
+          "id": "it-tools",
+          "name": "IT-Tools",
+          "url": "https://it-tools.tech/",
+          "desc": "算子网、转编码、算哈希，打开网页就能用。",
+          "tags": [
+            "工具",
+            "编解码",
+            "子网",
+            "json",
+            "在线"
+          ],
+          "shortName": "IT-Tools",
+          "icon": "assets/icons/it-tools.png",
+          "code": "w"
+        },
+        {
+          "id": "cobalt",
+          "name": "cobalt",
+          "url": "https://cobalt.tools/",
+          "desc": "粘贴链接，保存支持站点的音频或视频。",
+          "tags": [
+            "视频",
+            "音频",
+            "下载",
+            "工具"
+          ],
+          "shortName": "cobalt",
+          "icon": "assets/icons/cobalt.png",
+          "code": "r"
+        },
+        {
+          "id": "localsend",
+          "code": "1z",
+          "name": "LocalSend 局域网传文件",
+          "shortName": "LocalSend",
+          "url": "https://localsend.org/",
+          "desc": "手机和电脑连着同一个 Wi-Fi 时，可以直接互传原图和视频。",
+          "tags": [
+            "LocalSend",
+            "局域网",
+            "传文件",
+            "手机"
+          ],
+          "icon": "assets/icons/localsend.png"
+        },
+        {
+          "id": "pdf-arranger",
+          "code": "20",
+          "name": "PDF Arranger",
+          "shortName": "PDF排页",
+          "url": "https://github.com/pdfarranger/pdfarranger",
+          "desc": "把扫描反了的页面转正，再拖动缩略图，把几份 PDF 拼成一份。",
+          "tags": [
+            "PDF",
+            "合并",
+            "拆分",
+            "旋转",
+            "离线"
+          ],
+          "icon": "assets/icons/pdf-arranger.svg"
+        },
+        {
+          "id": "drawio",
+          "code": "21",
+          "name": "draw.io 在线绘图",
+          "shortName": "draw.io",
+          "url": "https://app.diagrams.net/",
+          "desc": "拖几个方框连上线，就能画出家里的网络拓扑或一张办事流程图。",
+          "tags": [
+            "draw.io",
+            "流程图",
+            "网络拓扑",
+            "架构图"
+          ],
+          "icon": "assets/icons/drawio.png"
+        },
+        {
+          "id": "zoterobib",
+          "code": "22",
+          "name": "ZoteroBib 引用生成器",
+          "shortName": "ZoteroBib",
+          "url": "https://zbib.org/",
+          "desc": "贴入书号、网址或 DOI，给文章末尾生成一条参考文献。",
+          "tags": [
+            "ZoteroBib",
+            "引用",
+            "论文",
+            "DOI",
+            "ISBN"
+          ],
+          "icon": "assets/icons/zoterobib.png"
+        },
+        {
+          "id": "kate-editor",
+          "code": "23",
+          "name": "Kate 文本编辑器",
+          "shortName": "Kate",
+          "url": "https://apps.kde.org/kate/",
+          "desc": "同时打开几份配置文件，在多个标签页里查找和替换文字。",
+          "tags": [
+            "Kate",
+            "文本编辑",
+            "查找替换",
+            "配置文件",
+            "KDE"
+          ],
+          "icon": "assets/icons/kate-editor.svg"
+        }
+      ]
+    },
+    {
+      "id": "explore",
+      "name": "阅读摸鱼",
+      "label": "维基百科、观星、解谜与棋类",
+      "items": [
+        {
+          "id": "wikipedia-zh",
+          "code": "24",
+          "name": "中文维基百科",
+          "shortName": "维基百科",
+          "url": "https://zh.wikipedia.org/",
+          "desc": "遇到不熟的人名或概念先查条目，想深挖就顺着脚注找出处。",
+          "tags": [
+            "百科",
+            "中文",
+            "知识",
+            "参考资料"
+          ],
+          "icon": "assets/icons/wikipedia-zh.png"
+        },
+        {
+          "id": "wikisource-zh",
+          "code": "25",
+          "name": "中文维基文库",
+          "shortName": "维基文库",
+          "url": "https://zh.wikisource.org/",
+          "desc": "记得一句诗文却不确定原句，来翻作品全文和上下文。",
+          "tags": [
+            "阅读",
+            "古籍",
+            "诗词",
+            "原文"
+          ],
+          "icon": "assets/icons/wikisource-zh.png"
+        },
+        {
+          "id": "wiktionary-zh",
+          "code": "26",
+          "name": "中文维基词典",
+          "shortName": "维基词典",
+          "url": "https://zh.wiktionary.org/",
+          "desc": "看到生字或外语词时，查它的读音、词义和用法。",
+          "tags": [
+            "词典",
+            "读音",
+            "词源",
+            "外语"
+          ],
+          "icon": "assets/icons/wiktionary-zh.png"
+        },
+        {
+          "id": "nasa-apod",
+          "code": "27",
+          "name": "NASA 每日天文图",
+          "shortName": "每日天文",
+          "url": "https://science.nasa.gov/apod/",
+          "desc": "每天看一幅天文影像，配文会解释画面里究竟是什么。",
+          "tags": [
+            "NASA",
+            "天文",
+            "摄影",
+            "科普",
+            "APOD"
+          ],
+          "icon": "assets/icons/nasa-apod.png"
+        },
+        {
+          "id": "stellarium-web",
+          "code": "28",
+          "name": "Stellarium 在线星图",
+          "shortName": "Stellarium",
+          "url": "https://stellarium.com/sky/",
+          "desc": "选好地点和时间，对着星图认一认今晚窗外那颗亮星。",
+          "tags": [
+            "星图",
+            "观星",
+            "天文",
+            "星座"
+          ],
+          "icon": "assets/icons/stellarium-web.png"
+        },
+        {
+          "id": "tatham-puzzles",
+          "code": "29",
+          "name": "Simon Tatham 单人谜题集",
+          "shortName": "逻辑谜题",
+          "url": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+          "desc": "挑一道数独、搭桥或连线题，在浏览器里就能开玩。",
+          "tags": [
+            "益智",
+            "数独",
+            "逻辑",
+            "网页小游戏",
+            "摸鱼"
+          ],
+          "icon": "assets/icons/tatham-puzzles.png"
+        },
+        {
+          "id": "lichess",
+          "code": "2a",
+          "name": "Lichess 国际象棋",
+          "shortName": "Lichess",
+          "url": "https://lichess.org/",
+          "desc": "有空就在线下一盘，只有两分钟也能做一道战术题。",
+          "tags": [
+            "Lichess",
+            "国际象棋",
+            "棋类",
+            "战术题",
+            "摸鱼"
+          ],
+          "icon": "assets/icons/lichess.svg"
+        }
+      ]
+    },
+    {
+      "id": "akiacg",
+      "name": "AkiACG",
+      "label": "秋月社区与开源项目入口",
+      "items": [
+        {
+          "id": "aki-forum",
+          "name": "AkiACG 论坛",
+          "url": "https://forum.akiacg.com/",
+          "desc": "秋月的划水论坛！聊音游，也聊修电脑。",
+          "tags": [
+            "社区",
+            "论坛",
+            "flarum",
+            "讨论",
+            "划水"
+          ],
+          "shortName": "AkiACG 论坛",
+          "icon": "assets/icons/aki-forum.png",
+          "code": "11"
+        },
+        {
+          "id": "aki-home",
+          "name": "秋月划水网",
+          "url": "https://akiacg.com/",
+          "desc": "AkiACG 主页。云霞服务器的介绍也在这。",
+          "tags": [
+            "主站",
+            "主页",
+            "akiacg",
+            "云霞",
+            "mc"
+          ],
+          "shortName": "秋月划水网",
+          "icon": "assets/icons/aki-home.png",
+          "code": "12"
+        },
+        {
+          "id": "aki-haisairova",
+          "name": "南雲秋月个人站",
+          "url": "https://haisairova.akiacg.com/",
+          "desc": "秋月的个人主页，Haisairova。",
+          "tags": [
+            "个人站",
+            "秋月",
+            "haisairova"
+          ],
+          "shortName": "南雲秋月",
+          "icon": "assets/icons/aki-haisairova.png",
+          "code": "13"
+        },
+        {
+          "id": "aki-network",
+          "name": "AkiACG 网络文档",
+          "url": "https://github.com/Akizuki-Technics/AkiACG-Network",
+          "desc": "秋月重工的网络技术文档，放在 GitHub 上。",
+          "tags": [
+            "网络",
+            "文档",
+            "数通",
+            "github"
+          ],
+          "shortName": "网络文档",
+          "icon": "assets/icons/aki-network.png",
+          "code": "14"
+        },
+        {
+          "id": "aki-vvvf",
+          "name": "VVVF-Lab",
+          "url": "https://github.com/Haisairova-Official/VVVF-Lab",
+          "desc": "用 GPS 测速度，模拟列车加减速时的变频声。",
+          "tags": [
+            "铁路",
+            "音频",
+            "开源",
+            "gps",
+            "列车"
+          ],
+          "shortName": "VVVF-Lab",
+          "icon": "assets/icons/aki-vvvf.png",
+          "code": "15"
+        }
+      ]
+    }
+  ]
+}

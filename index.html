@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141824">
+  <meta name="color-scheme" content="dark">
+  <title>AkiACG导航</title>
+  <meta name="description" content="AkiACG导航：分类小图标文件夹、星标收藏与最近使用、随机二次元与本机自定义模糊壁纸。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=20261127-v6">
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem('akiacg_nav_wp_v1');
+        var cfg = raw ? JSON.parse(raw) : null;
+        var defBlur = window.innerWidth <= 640 ? 4 : 6;
+        var b = cfg && typeof cfg.blur === 'number' ? Math.max(0, Math.min(18, cfg.blur)) : defBlur;
+        document.documentElement.style.setProperty('--bg-blur', b + 'px');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Layer 1: Full-bleed Wallpaper (Random Anime / Scenery / Local IndexedDB / Pure) + Blur -->
+  <div class="bg-stage" id="bg-stage" aria-hidden="true">
+    <img class="bg-img" id="bg-a" alt="" decoding="async" referrerpolicy="no-referrer">
+    <img class="bg-img" id="bg-b" alt="" decoding="async" referrerpolicy="no-referrer">
+  </div>
+  <!-- Layer 2: Soft Adaptive Contrast Scrim -->
+  <div class="bg-scrim" aria-hidden="true"></div>
+
+  <!-- Layer 3: Sharp Launchpad UI -->
+  <main class="stage" id="main">
+    <header class="hero">
+      <time class="clock" id="clock" aria-label="当前时间">00:00:00</time>
+      <p class="sub-note" id="sub-note">AkiACG导航 · 输入找站，回车用 Bing 搜索</p>
+    </header>
+
+    <section class="search-wrap" aria-label="站内与网页搜索">
+      <form class="search-bar" id="search-form" role="search">
+        <button type="button" class="engine-btn" id="engine-btn"
+                aria-haspopup="menu" aria-expanded="false" aria-controls="engine-popover"
+                title="切换搜索引擎">
+          <span class="engine-dot" id="engine-dot" aria-hidden="true"></span>
+          <span class="engine-name" id="engine-name">Bing</span>
+          <svg class="chev-svg" width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 4.5 6 7.5 9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <input id="search-input" type="search" autocomplete="off" spellcheck="false"
+               placeholder="今天想找什么？" aria-label="输入站名、关键词或网页搜索词">
+
+        <button type="button" class="search-clear" id="search-clear" aria-label="清空输入" hidden>×</button>
+        <button type="submit" class="search-submit" id="search-submit" aria-label="搜索">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.5-3.5"/>
+          </svg>
+        </button>
+      </form>
+
+      <div class="popover engine-popover" id="engine-popover" role="menu" hidden></div>
+    </section>
+
+    <section class="pad-stage" id="pad-stage" aria-label="星标收藏、最近使用与分类文件夹">
+      <!-- Sleek Quick-Access Switcher: Starred / Recent / Most Frequent -->
+      <div class="quick-bar" id="quick-bar" role="tablist" aria-label="快捷入口">
+        <button type="button" class="quick-tab" data-tab="starred" role="tab" aria-selected="false">
+          <span class="star-glyph" aria-hidden="true">★</span>
+          <span>星标收藏</span>
+          <span class="quick-cnt" id="cnt-starred" hidden>0</span>
+        </button>
+        <button type="button" class="quick-tab" data-tab="recent" role="tab" aria-selected="false">
+          <span>最近使用</span>
+          <span class="quick-cnt" id="cnt-recent" hidden>0</span>
+        </button>
+        <button type="button" class="quick-tab" data-tab="frequent" role="tab" aria-selected="false">
+          <span>最常访问</span>
+          <span class="quick-cnt" id="cnt-frequent" hidden>0</span>
+        </button>
+      </div>
+
+      <!-- Unified Launchpad Grid: Quick Row + 12 Category Folder Tiles (6x2 desktop / 4x3 mobile) -->
+      <div class="launchpad" id="launchpad"></div>
+
+      <!-- Instant Search Results Grid -->
+      <div class="launchpad search-results" id="search-results" hidden></div>
+
+      <!-- Empty / Retry State -->
+      <div class="pad-empty" id="pad-empty" hidden>
+        <p id="pad-empty-text"></p>
+        <button type="button" class="glass-btn" id="pad-empty-action" hidden></button>
+      </div>
+    </section>
+
+    <footer class="dock-bar" aria-label="分类、收藏与壁纸">
+      <div class="dock-anchor">
+        <button type="button" class="dock-pill" id="btn-spaces"
+                aria-haspopup="menu" aria-expanded="false" aria-controls="spaces-popover">
+          <span>分类</span>
+          <svg class="chev-svg" width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 7.5 6 4.5 9 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="popover dock-popover spaces-popover" id="spaces-popover" role="menu" hidden></div>
+      </div>
+
+      <div class="dock-anchor">
+        <button type="button" class="dock-pill" id="btn-pinned"
+                aria-haspopup="menu" aria-expanded="false" aria-controls="pinned-popover">
+          <span id="pinned-label">收藏与记录</span>
+          <svg class="chev-svg" width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 7.5 6 4.5 9 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="popover dock-popover pinned-popover" id="pinned-popover" role="menu" hidden>
+          <p class="pop-note">「最近使用」和「最常访问」存在本机 Cookie；「星标收藏」和自定义链接存在本机浏览器，均不上传服务器。</p>
+          <button type="button" class="pop-row" id="btn-add-from-pop" role="menuitem">+ 添加自定义链接</button>
+          <div class="pop-split">
+            <button type="button" class="pop-mini-btn" id="btn-export" role="menuitem">导出备份</button>
+            <button type="button" class="pop-mini-btn" id="btn-import" role="menuitem">导入备份</button>
+          </div>
+          <button type="button" class="pop-mini-btn pop-danger-btn" id="btn-clear-freq" role="menuitem">清空最近与频次记录（Cookie）</button>
+          <input type="file" id="import-file" accept="application/json,.json" hidden>
+        </div>
+      </div>
+
+      <div class="dock-anchor">
+        <button type="button" class="dock-pill" id="btn-wallpaper"
+                aria-haspopup="dialog" aria-expanded="false" aria-controls="wallpaper-popover">
+          <span>壁纸</span>
+        </button>
+        <div class="popover dock-popover wallpaper-popover" id="wallpaper-popover" hidden>
+          <div class="wp-head">
+            <span class="wp-title">壁纸</span>
+            <button type="button" class="wp-next-btn" id="btn-wp-next">换一张</button>
+          </div>
+          <div class="wp-modes" id="wp-modes" role="radiogroup" aria-label="壁纸来源">
+            <button type="button" data-mode="anime" role="radio" aria-checked="true">二次元</button>
+            <button type="button" data-mode="scenery" role="radio" aria-checked="false">风景</button>
+            <button type="button" data-mode="custom" role="radio" aria-checked="false">本地</button>
+            <button type="button" data-mode="pure" role="radio" aria-checked="false">纯色</button>
+          </div>
+          <div class="wp-custom-bar" id="wp-custom-bar" hidden>
+            <span class="wp-custom-meta" id="wp-custom-meta">仅保存在本机浏览器，不上传服务器</span>
+            <div class="wp-custom-actions">
+              <button type="button" class="pop-mini-btn" id="btn-wp-upload">选择图片</button>
+              <button type="button" class="pop-mini-btn pop-danger-btn" id="btn-wp-clear" hidden>清除</button>
+            </div>
+          </div>
+          <input type="file" id="wp-file" accept="image/png,image/jpeg,image/webp,image/avif,image/gif" hidden>
+          <label class="wp-slider-row" for="wp-blur">
+            <span>模糊度</span>
+            <output id="wp-blur-val">6px</output>
+          </label>
+          <input type="range" id="wp-blur" min="0" max="18" step="1" value="6">
+          <p class="wp-status" id="wp-status" hidden></p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Expanded iOS/Launchpad Category Folder Overlay -->
+  <div class="folder-backdrop" id="folder-backdrop" hidden>
+    <section class="folder-panel" id="folder-panel" role="dialog" aria-modal="true" aria-labelledby="folder-title">
+      <div class="folder-head">
+        <button type="button" class="folder-nav-btn" id="folder-prev" aria-label="上一个分类">‹</button>
+        <div class="folder-title-wrap">
+          <h2 id="folder-title"></h2>
+          <span class="folder-count" id="folder-count"></span>
+        </div>
+        <button type="button" class="folder-nav-btn" id="folder-next" aria-label="下一个分类">›</button>
+        <button type="button" class="folder-close" id="folder-close" aria-label="关闭分类">×</button>
+      </div>
+      <div class="folder-grid" id="folder-grid"></div>
+    </section>
+  </div>
+
+  <!-- Hover / keyboard focus tooltip -->
+  <div class="tile-tip" id="tile-tip" role="tooltip" hidden>
+    <div class="tile-tip-head">
+      <strong id="tile-tip-name"></strong>
+      <span id="tile-tip-host"></span>
+    </div>
+    <p id="tile-tip-desc"></p>
+  </div>
+
+  <!-- Right-click / long-press / Shift+F10 context menu -->
+  <div class="popover ctx-menu" id="ctx-menu" role="menu" hidden></div>
+
+  <!-- Add / Edit custom link dialog -->
+  <dialog class="modal" id="link-modal" aria-labelledby="link-modal-title">
+    <form method="dialog" class="modal-card" id="link-form" novalidate>
+      <div class="modal-head">
+        <h2 id="link-modal-title">添加自定义链接</h2>
+        <button type="button" class="modal-close" data-close aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body">
+        <label class="field">
+          <span>站名</span>
+          <input id="link-name" type="text" maxlength="40" placeholder="例如：路由器后台" required>
+          <span class="field-error" id="link-name-err" hidden></span>
+        </label>
+        <label class="field">
+          <span>网址</span>
+          <input id="link-url" type="url" placeholder="例如：192.168.1.1 或 https://example.com" required>
+          <span class="field-error" id="link-url-err" hidden></span>
+        </label>
+        <label class="field">
+          <span>一句话备注（可选）</span>
+          <input id="link-desc" type="text" maxlength="80" placeholder="用来做什么">
+        </label>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="ghost-btn" data-close>取消</button>
+        <button type="submit" class="primary-btn">保存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Custom search engine dialog -->
+  <dialog class="modal" id="engine-modal" aria-labelledby="engine-modal-title">
+    <form method="dialog" class="modal-card" id="engine-form" novalidate>
+      <div class="modal-head">
+        <h2 id="engine-modal-title">自定义搜索引擎</h2>
+        <button type="button" class="modal-close" data-close aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-hint">在搜索链接里用 <code>{q}</code> 占住关键词的位置，例如 <code>https://duckduckgo.com/?q={q}</code>。</p>
+        <label class="field">
+          <span>名称</span>
+          <input id="engine-name-input" type="text" maxlength="16" placeholder="例如：DuckDuckGo" required>
+          <span class="field-error" id="engine-name-err" hidden></span>
+        </label>
+        <label class="field">
+          <span>搜索链接</span>
+          <input id="engine-url-input" type="url" placeholder="https://example.com/search?q={q}" required>
+          <span class="field-error" id="engine-url-err" hidden></span>
+        </label>
+        <div class="custom-engine-list" id="custom-engine-list"></div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="ghost-btn" data-close>取消</button>
+        <button type="submit" class="primary-btn">添加并启用</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Top Toast with optional Undo -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span id="toast-msg"></span>
+    <button type="button" class="toast-undo" id="toast-undo" hidden>撤销</button>
+  </div>
+
+  <script src="app.js?v=20261127-v6" defer></script>
+</body>
+</html>
