@@ -270,6 +270,23 @@
             "日本"
           ],
           "icon": "assets/icons/media-arts-db.png"
+        },
+        {
+          "id": "vivytv",
+          "code": "2b",
+          "name": "vivyTV",
+          "shortName": "vivyTV",
+          "url": "https://vivyv.com/",
+          "desc": "【友情链接】查新番更新、浏览片库，在线观看动画。",
+          "tags": [
+            "友情链接",
+            "友链",
+            "vivy",
+            "看番",
+            "新番",
+            "动漫"
+          ],
+          "icon": "assets/icons/vivytv.png"
         }
       ]
     },
